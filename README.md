@@ -181,4 +181,4 @@ The Hostel & Mess Management System is a reliable and scalable solution for educ
 
 ## Author
 
-Sidarth S
+Jeevasidarth 
